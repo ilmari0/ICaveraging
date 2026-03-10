@@ -1,0 +1,13 @@
+The averaging.py script has to be run from the case directory that you want to post-process. It creates files MAEvalues and MSEvalues into the case dir which contain the performance numerics for axial velocity and TKE.
+
+Reference data is from:
+
+(experimental)
+A. P. Morse, J. H. Whitelaw, and M. Yianneskis, “Turbulent flow measure
+ments by laser-doppler anemometry in motored piston-cylinder assemblies,”
+Journal of Fluids Engineering, vol. 101, pp. 208–216, 1979.
+
+(DNS)
+M.Schmitt, C. E. Frouzakis, A. G. Tomboulides, Y. M. Wright, and K. Boulou
+chos, “Direct numerical simulation of multiple cycles in a valve/piston assem
+bly,” Physics of Fluids, vol. 26, no. 3, 2014.
